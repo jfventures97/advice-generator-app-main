@@ -1,0 +1,76 @@
+
+
+body { 
+    height: 100%;
+    background-color: #1f2633ff;
+    font-family: "Manrope", sans-serif;
+}
+
+
+
+.main-container {
+    text-align: center;
+    background-color: #323a49ff;
+    margin-top: 15em;
+    min-height: 17em;
+    width: 90%;
+    margin-right: auto;
+    margin-left : auto;
+    border-radius: 20px;
+    position: relative;
+
+}
+
+.advice-number { 
+ color: #52ffa8ff;
+ padding-top : 50px;
+ font-size: 12px;
+ font-family: "Manrope", sans-serif;
+ letter-spacing: 5px;
+ font-weight: bold;
+
+}
+
+
+.advice-text { 
+    color: #cee3e9ff;
+    font-size: 25px;
+    font-family: "Manrope", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  width: 80%;
+  margin: 0 auto;
+  padding-bottom: 15px;
+  
+}
+
+
+.dice-container {
+    position: absolute;
+    bottom : -30px;
+    left: 50%;
+     transform: translateX(-50%);
+  background-color: #52ffa8;
+padding: 20px;
+border-radius: 50%;
+display: inline-flex;
+ justify-content: center;
+  align-items: center;
+  margin-top: 0.6em;
+}
+
+.pattern-divider-section {
+    background-image: url("./images/pattern-divider-mobile.svg");
+  background-repeat: no-repeat;   /* prevents tiling */
+  background-position: center;    /* centers the divider */
+  background-size: contain;       /* scales it properly */
+  height: 20px;                   /* give it a visible height */
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+@media (min-width : 1400px) {
+    .main-container {
+        width: 50%;
+    }
+}
